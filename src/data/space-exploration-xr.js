@@ -2,7 +2,6 @@ export const spaceExplorationVideos = [
   {
     id: "space-exploration-demo",
     title: "Demo Video",
-    playbackId: null,
-    placeholder: "Mux playback ID not provided.",
+    playbackId: "Py2kvrYaVRk8NJmGHvlz9k1FAciKPxNVSoywOkp6mOg",
   },
 ];
