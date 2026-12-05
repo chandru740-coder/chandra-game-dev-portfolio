@@ -8,19 +8,23 @@ import InteractableGameTemplate from "./components/InteractableGameTemplate.jsx"
 import Projects from "./components/Projects.jsx";
 import SiteFooter from "./components/SiteFooter.jsx";
 import SiteHeader from "./components/SiteHeader.jsx";
+import ThreeLevelCarGame from "./components/ThreeLevelCarGame.jsx";
 import { portfolioImages } from "./data/portfolio.js";
 
 const ECHOES_PATH = "/projects/echoes-of-tomorrow";
 const CAR_CINEMATICS_PATH = "/projects/car-cinematics";
 const INTERACTABLE_TEMPLATE_PATH = "/projects/interactable-game-template";
+const THREE_LEVEL_CAR_GAME_PATH = "/projects/three-level-car-game";
 
 export default function App() {
   const currentPath = window.location.pathname.replace(/\/+$/, "") || "/";
   const isEchoesCaseStudy = currentPath === ECHOES_PATH;
   const isCarCinematics = currentPath === CAR_CINEMATICS_PATH;
   const isInteractableTemplate = currentPath === INTERACTABLE_TEMPLATE_PATH;
-  const isProjectPlaceholder = isCarCinematics || isInteractableTemplate;
-  const isHomepage = !isEchoesCaseStudy && !isProjectPlaceholder;
+  const isThreeLevelCarGame = currentPath === THREE_LEVEL_CAR_GAME_PATH;
+  const isProjectPage =
+    isCarCinematics || isInteractableTemplate || isThreeLevelCarGame;
+  const isHomepage = !isEchoesCaseStudy && !isProjectPage;
 
   useEffect(() => {
     document.title = isEchoesCaseStudy
@@ -29,7 +33,9 @@ export default function App() {
         ? "Premium Garage — Automotive Cinematics | Project"
         : isInteractableTemplate
           ? "Interactable Game Template | Project"
-          : "Gameplay Systems Programmer | Portfolio";
+          : isThreeLevelCarGame
+            ? "Three-Level Car Game | Project"
+            : "Gameplay Systems Programmer | Portfolio";
 
     if (isHomepage) {
       const availableImages = Object.fromEntries(
@@ -37,7 +43,13 @@ export default function App() {
       );
       window.hallmarkSlots(availableImages);
     }
-  }, [isEchoesCaseStudy, isCarCinematics, isInteractableTemplate, isHomepage]);
+  }, [
+    isEchoesCaseStudy,
+    isCarCinematics,
+    isInteractableTemplate,
+    isThreeLevelCarGame,
+    isHomepage,
+  ]);
 
   if (isEchoesCaseStudy) {
     return <EchoesCaseStudy />;
@@ -49,6 +61,10 @@ export default function App() {
 
   if (isInteractableTemplate) {
     return <InteractableGameTemplate />;
+  }
+
+  if (isThreeLevelCarGame) {
+    return <ThreeLevelCarGame />;
   }
 
   return (

@@ -8,6 +8,7 @@ export const projects = [
     imageHint: "Existing project screenshot.",
     imageAlt: "A ruined stone bridge and stairway in Echoes of Tomorrow.",
     href: "/projects/echoes-of-tomorrow/",
+    category: "UNREAL ENGINE 5",
   },
   {
     id: "car-cinematics",
@@ -18,6 +19,7 @@ export const projects = [
     imageHint: "Add the project card image to public/images/car-cinematics/homepage/.",
     imageAlt: "Car Cinematics project image.",
     href: "/projects/car-cinematics/",
+    category: "UNREAL ENGINE 5",
   },
   {
     id: "interactable-game-template",
@@ -29,6 +31,34 @@ export const projects = [
     imageAlt: "Interactable Game Template project home screen.",
     status: "In Progress",
     href: "/projects/interactable-game-template/",
+    category: "UNREAL ENGINE 5",
+  },
+  {
+    id: "three-level-car-game",
+    title: "Three-Level Car Game",
+    description:
+      "A 3D driving game developed in Unity, featuring three progressively challenging levels.",
+    imageLabel: "Three-Level Car Game",
+    imageHint: "",
+    imageAlt: "A vehicle on a road in the Three-Level Car Game.",
+    href: "/projects/three-level-car-game/",
+    category: "UNITY",
+  },
+  {
+    id: "space-exploration-xr",
+    title: "Space Exploration Using XR",
+    imageLabel: "Space Exploration Using XR",
+    imageHint: "Project image not provided.",
+    imageAlt: "Space Exploration Using XR project image not provided.",
+    category: "UNITY XR",
+  },
+  {
+    id: "historical-tours-xr",
+    title: "Historical Tours and Monuments Using XR",
+    imageLabel: "Historical Tours and Monuments Using XR",
+    imageHint: "Project image not provided.",
+    imageAlt: "Historical Tours and Monuments Using XR project image not provided.",
+    category: "UNITY XR",
   },
 ];
 
@@ -41,5 +71,9 @@ export const portfolioImages = {
   "interactable-game-template": {
     src: "/images/interactable-game-template/42460898-ed37-4b6c-9d8d-d08bfb976b2a.jpg",
     alt: "Interactable Game Template project home screen.",
+  },
+  "three-level-car-game": {
+    src: "/images/unity/car-game/Screenshot%202026-12-05%20120615.png",
+    alt: "A vehicle on a road in the Three-Level Car Game.",
   },
 };

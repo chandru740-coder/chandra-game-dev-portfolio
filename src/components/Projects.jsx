@@ -18,7 +18,7 @@ function ProjectCard({ project }) {
           <p className="project__status">{project.status}</p>
         )}
         <h3>{project.title}</h3>
-        <p>{project.description}</p>
+        {project.description && <p>{project.description}</p>}
       </div>
     </>
   );
@@ -56,6 +56,7 @@ function ProjectCard({ project }) {
             <span>URL pending</span>
           </span>
         ))}
+      <p className="project-category">{project.category}</p>
     </article>
   );
 }

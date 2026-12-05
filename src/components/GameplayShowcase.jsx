@@ -14,7 +14,7 @@ function GameplayVideoSection({ video }) {
       <div className="container">
         <div className="case-showcase__heading">
           <h2 id={`${video.id}-title`}>{video.title}</h2>
-          <p>{video.description}</p>
+          {video.description && <p>{video.description}</p>}
         </div>
         <MuxPlayer
           className="case-showcase__video"
@@ -32,10 +32,10 @@ function GameplayVideoSection({ video }) {
   );
 }
 
-export default function GameplayShowcase() {
+export default function GameplayShowcase({ videos = caseStudyVideos }) {
   return (
     <div className="case-showcases">
-      {caseStudyVideos.map((video) => (
+      {videos.map((video) => (
         <GameplayVideoSection key={video.id} video={video} />
       ))}
     </div>

@@ -36,6 +36,9 @@ export default function CarCinematicsCaseStudy() {
             <p className="case-hero__type">
               Unreal Engine 5 · Environment Design · Real-Time Cinematics
             </p>
+            <p className="project-category project-category--detail">
+              UNREAL ENGINE 5
+            </p>
             <h1 id="car-case-title">
               Premium Garage <span>— Automotive Cinematics</span>
             </h1>

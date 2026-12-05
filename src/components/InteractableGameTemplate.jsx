@@ -53,6 +53,9 @@ export default function InteractableGameTemplate() {
                 <p className="interactable-project__subtitle">
                   Gameplay Systems Development
                 </p>
+                <p className="project-category project-category--detail">
+                  UNREAL ENGINE 5
+                </p>
                 <h1 id="interactable-project-title">
                   Interactable Game Template
                 </h1>

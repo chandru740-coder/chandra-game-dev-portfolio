@@ -45,6 +45,9 @@ export default function EchoesCaseStudy() {
               Back to Work
             </a>
             <p className="case-hero__type">Third-person action game</p>
+            <p className="project-category project-category--detail">
+              UNREAL ENGINE 5
+            </p>
             <h1 id="case-title">Echoes of Tomorrow</h1>
             <p className="case-hero__summary">
               Developed in Unreal Engine 5, with gameplay systems primarily
