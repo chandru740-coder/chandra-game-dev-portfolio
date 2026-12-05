@@ -4,6 +4,7 @@ import CarCinematicsCaseStudy from "./components/CarCinematicsCaseStudy.jsx";
 import EchoesCaseStudy from "./components/EchoesCaseStudy.jsx";
 import FeaturedProject from "./components/FeaturedProject.jsx";
 import Hero from "./components/Hero.jsx";
+import HistoricalToursXR from "./components/HistoricalToursXR.jsx";
 import InteractableGameTemplate from "./components/InteractableGameTemplate.jsx";
 import Projects from "./components/Projects.jsx";
 import SiteFooter from "./components/SiteFooter.jsx";
@@ -17,6 +18,7 @@ const CAR_CINEMATICS_PATH = "/projects/car-cinematics";
 const INTERACTABLE_TEMPLATE_PATH = "/projects/interactable-game-template";
 const THREE_LEVEL_CAR_GAME_PATH = "/projects/three-level-car-game";
 const SPACE_EXPLORATION_XR_PATH = "/projects/space-exploration-xr";
+const HISTORICAL_TOURS_XR_PATH = "/projects/historical-tours-xr";
 
 export default function App() {
   const currentPath = window.location.pathname.replace(/\/+$/, "") || "/";
@@ -25,11 +27,13 @@ export default function App() {
   const isInteractableTemplate = currentPath === INTERACTABLE_TEMPLATE_PATH;
   const isThreeLevelCarGame = currentPath === THREE_LEVEL_CAR_GAME_PATH;
   const isSpaceExplorationXR = currentPath === SPACE_EXPLORATION_XR_PATH;
+  const isHistoricalToursXR = currentPath === HISTORICAL_TOURS_XR_PATH;
   const isProjectPage =
     isCarCinematics ||
     isInteractableTemplate ||
     isThreeLevelCarGame ||
-    isSpaceExplorationXR;
+    isSpaceExplorationXR ||
+    isHistoricalToursXR;
   const isHomepage = !isEchoesCaseStudy && !isProjectPage;
 
   useEffect(() => {
@@ -43,7 +47,9 @@ export default function App() {
             ? "Three-Level Car Game | Project"
             : isSpaceExplorationXR
               ? "Space Exploration Using XR | Project"
-              : "Gameplay Systems Programmer | Portfolio";
+              : isHistoricalToursXR
+                ? "Historical Tours and Monuments Using XR | Project"
+                : "Gameplay Systems Programmer | Portfolio";
 
     if (isHomepage) {
       const availableImages = Object.fromEntries(
@@ -57,6 +63,7 @@ export default function App() {
     isInteractableTemplate,
     isThreeLevelCarGame,
     isSpaceExplorationXR,
+    isHistoricalToursXR,
     isHomepage,
   ]);
 
@@ -78,6 +85,10 @@ export default function App() {
 
   if (isSpaceExplorationXR) {
     return <SpaceExplorationXR />;
+  }
+
+  if (isHistoricalToursXR) {
+    return <HistoricalToursXR />;
   }
 
   return (

@@ -58,9 +58,12 @@ export const projects = [
   {
     id: "historical-tours-xr",
     title: "Historical Tours and Monuments Using XR",
+    description:
+      "A virtual historical tourism experience developed using Unity XR for the Meta Quest VR headset.",
     imageLabel: "Historical Tours and Monuments Using XR",
-    imageHint: "Project image not provided.",
-    imageAlt: "Historical Tours and Monuments Using XR project image not provided.",
+    imageHint: "",
+    imageAlt: "A stone amphitheater viewed from inside a virtual historical environment.",
+    href: "/projects/historical-tours-xr/",
     category: "UNITY XR",
   },
 ];
@@ -82,5 +85,9 @@ export const portfolioImages = {
   "space-exploration-xr": {
     src: "/images/unity/space-exploration/Screenshot%202026-12-05%20143032.png",
     alt: "A spaceship near an orange planet against a star-filled space sky.",
+  },
+  "historical-tours-xr": {
+    src: "/images/unity/historical-tours/Screenshot%202026-12-05%20143128.png",
+    alt: "A stone amphitheater viewed from inside a virtual historical environment.",
   },
 };
