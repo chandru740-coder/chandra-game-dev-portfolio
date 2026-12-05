@@ -8,6 +8,7 @@ import InteractableGameTemplate from "./components/InteractableGameTemplate.jsx"
 import Projects from "./components/Projects.jsx";
 import SiteFooter from "./components/SiteFooter.jsx";
 import SiteHeader from "./components/SiteHeader.jsx";
+import SpaceExplorationXR from "./components/SpaceExplorationXR.jsx";
 import ThreeLevelCarGame from "./components/ThreeLevelCarGame.jsx";
 import { portfolioImages } from "./data/portfolio.js";
 
@@ -15,6 +16,7 @@ const ECHOES_PATH = "/projects/echoes-of-tomorrow";
 const CAR_CINEMATICS_PATH = "/projects/car-cinematics";
 const INTERACTABLE_TEMPLATE_PATH = "/projects/interactable-game-template";
 const THREE_LEVEL_CAR_GAME_PATH = "/projects/three-level-car-game";
+const SPACE_EXPLORATION_XR_PATH = "/projects/space-exploration-xr";
 
 export default function App() {
   const currentPath = window.location.pathname.replace(/\/+$/, "") || "/";
@@ -22,8 +24,12 @@ export default function App() {
   const isCarCinematics = currentPath === CAR_CINEMATICS_PATH;
   const isInteractableTemplate = currentPath === INTERACTABLE_TEMPLATE_PATH;
   const isThreeLevelCarGame = currentPath === THREE_LEVEL_CAR_GAME_PATH;
+  const isSpaceExplorationXR = currentPath === SPACE_EXPLORATION_XR_PATH;
   const isProjectPage =
-    isCarCinematics || isInteractableTemplate || isThreeLevelCarGame;
+    isCarCinematics ||
+    isInteractableTemplate ||
+    isThreeLevelCarGame ||
+    isSpaceExplorationXR;
   const isHomepage = !isEchoesCaseStudy && !isProjectPage;
 
   useEffect(() => {
@@ -35,7 +41,9 @@ export default function App() {
           ? "Interactable Game Template | Project"
           : isThreeLevelCarGame
             ? "Three-Level Car Game | Project"
-            : "Gameplay Systems Programmer | Portfolio";
+            : isSpaceExplorationXR
+              ? "Space Exploration Using XR | Project"
+              : "Gameplay Systems Programmer | Portfolio";
 
     if (isHomepage) {
       const availableImages = Object.fromEntries(
@@ -48,6 +56,7 @@ export default function App() {
     isCarCinematics,
     isInteractableTemplate,
     isThreeLevelCarGame,
+    isSpaceExplorationXR,
     isHomepage,
   ]);
 
@@ -65,6 +74,10 @@ export default function App() {
 
   if (isThreeLevelCarGame) {
     return <ThreeLevelCarGame />;
+  }
+
+  if (isSpaceExplorationXR) {
+    return <SpaceExplorationXR />;
   }
 
   return (

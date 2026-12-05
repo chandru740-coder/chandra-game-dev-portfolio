@@ -16,17 +16,23 @@ function GameplayVideoSection({ video }) {
           <h2 id={`${video.id}-title`}>{video.title}</h2>
           {video.description && <p>{video.description}</p>}
         </div>
-        <MuxPlayer
-          className="case-showcase__video"
-          playbackId={video.playbackId}
-          streamType="on-demand"
-          controls
-          autoPlay={false}
-          loop={false}
-          muted={false}
-          playsInline
-          aria-label={video.title}
-        />
+        {video.playbackId ? (
+          <MuxPlayer
+            className="case-showcase__video"
+            playbackId={video.playbackId}
+            streamType="on-demand"
+            controls
+            autoPlay={false}
+            loop={false}
+            muted={false}
+            playsInline
+            aria-label={video.title}
+          />
+        ) : (
+          <div className="case-showcase__placeholder" role="status">
+            <p>{video.placeholder}</p>
+          </div>
+        )}
       </div>
     </section>
   );

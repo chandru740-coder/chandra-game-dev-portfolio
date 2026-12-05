@@ -47,9 +47,12 @@ export const projects = [
   {
     id: "space-exploration-xr",
     title: "Space Exploration Using XR",
+    description:
+      "An immersive Unity XR space exploration experience for Meta Quest VR, developed as a team project.",
     imageLabel: "Space Exploration Using XR",
-    imageHint: "Project image not provided.",
-    imageAlt: "Space Exploration Using XR project image not provided.",
+    imageHint: "",
+    imageAlt: "A spaceship near an orange planet against a star-filled space sky.",
+    href: "/projects/space-exploration-xr/",
     category: "UNITY XR",
   },
   {
@@ -75,5 +78,9 @@ export const portfolioImages = {
   "three-level-car-game": {
     src: "/images/unity/car-game/Screenshot%202026-12-05%20120615.png",
     alt: "A vehicle on a road in the Three-Level Car Game.",
+  },
+  "space-exploration-xr": {
+    src: "/images/unity/space-exploration/Screenshot%202026-12-05%20143032.png",
+    alt: "A spaceship near an orange planet against a star-filled space sky.",
   },
 };
