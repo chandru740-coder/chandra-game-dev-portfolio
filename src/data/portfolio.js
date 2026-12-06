@@ -23,13 +23,12 @@ export const projects = [
   },
   {
     id: "interactable-game-template",
-    title: "Interactable Game Template",
+    title: "Reusable Interactable Game Template",
     description:
-      "An interactive gameplay systems and template project currently in development.",
-    imageLabel: "Interactable Game Template project home screen",
+      "A reusable Unreal Engine 5 Blueprint interaction framework with configurable prompts, focused-object highlighting, pickups and doors.",
+    imageLabel: "Reusable Interactable Game Template cover image",
     imageHint: "",
-    imageAlt: "Interactable Game Template project home screen.",
-    status: "In Progress",
+    imageAlt: "The interaction test level with a player character, interaction objects and doors.",
     href: "/projects/interactable-game-template/",
     category: "UNREAL ENGINE 5",
   },
@@ -75,8 +74,8 @@ export const portfolioImages = {
   "car-cinematics":
     "/images/car-cinematics/homepage/Screenshot%202026-11-01%20140728.png",
   "interactable-game-template": {
-    src: "/images/interactable-game-template/42460898-ed37-4b6c-9d8d-d08bfb976b2a.jpg",
-    alt: "Interactable Game Template project home screen.",
+    src: "/images/Interactablegametemplate/coverphoto/42460898-ed37-4b6c-9d8d-d08bfb976b2a.jpg",
+    alt: "The interaction test level with a player character, interaction objects and doors.",
   },
   "three-level-car-game": {
     src: "/images/unity/car-game/Screenshot%202026-12-05%20120615.png",

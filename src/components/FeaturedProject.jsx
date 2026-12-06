@@ -17,12 +17,11 @@ export default function FeaturedProject() {
             className="featured-image"
           />
           <div className="featured-copy">
-            <p className="project__status">In Progress</p>
             <h2 id="featured-title">Project in Focus</h2>
-            <h3>Interactable Game Template</h3>
+            <h3>Reusable Interactable Game Template</h3>
             <p>
-              An interactive gameplay systems and template project currently
-              in development.
+              A modular Unreal Engine 5 Blueprint framework for reusable object
+              interactions, including pickups and doors.
             </p>
             <a
               className="button featured-action"

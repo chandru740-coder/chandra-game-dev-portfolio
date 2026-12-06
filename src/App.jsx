@@ -42,7 +42,7 @@ export default function App() {
       : isCarCinematics
         ? "Premium Garage — Automotive Cinematics | Project"
         : isInteractableTemplate
-          ? "Interactable Game Template | Project"
+          ? "Reusable Interactable Game Template | Project"
           : isThreeLevelCarGame
             ? "Three-Level Car Game | Project"
             : isSpaceExplorationXR

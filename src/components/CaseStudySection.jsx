@@ -42,6 +42,13 @@ export default function CaseStudySection({ section, layout = "right" }) {
           <div className="case-section__copy">
             <h2 id={`${section.id}-title`}>{section.title}</h2>
             {section.lead && <p className="case-section__lead">{section.lead}</p>}
+            {section.steps && (
+              <ol className="case-steps">
+                {section.steps.map((step) => (
+                  <li key={step}>{step}</li>
+                ))}
+              </ol>
+            )}
             {section.paragraphs?.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
